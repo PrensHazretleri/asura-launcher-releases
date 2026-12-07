@@ -1,5 +1,10 @@
 [
   {
+    "title": "Asura Launcher 2.8.0 çıktı: Asura Pass, Yılbaşı Takvimi ve Silah Kaplamaları!",
+    "body": "Yeni Asura Pass sekmesinde görevlerle puan topla, Kış Sezonu'nun 30 seviyesindeki ödülleri al. Ana Sayfa'daki Yılbaşı Takvimi'nden 31 Aralık'a kadar her gün bir kutu aç; 10 kutu açana Yılbaşı Pelerini.\nKıyafet sayfasında silah kaplamaları, öldürme mesajları, inci ve ok izleri, totem efektleri; haftada bir kozmetiği 1 saat ücretsiz dene. Başarımlarla rozet ve unvan kazan, unvanın TAB listesinde ve sohbette görünür.\nÖlüm özeti, PvP geçmişi, ceza itirazı ve ayar eşitleme de geldi. Her Cumartesi 21.00-23.00 Launcher Gecesi: görevlerden iki kat Pass puanı.",
+    "date": "2026-12-07"
+  },
+  {
     "title": "Asura Launcher 2.7.0 çıktı: Görevler, Sıralama ve Günün Mağazası!",
     "body": "Ana Sayfa'da her gün ve her hafta yeni görevler: bitir, kristali oyunda hemen al. Yeni Sıralama sekmesinde sunucunun en iyilerini ve herkesin profilini gör, FIFA tarzı oyuncu kartını oluşturup paylaş.\nKıyafet sayfasında her gün 4 kozmetik indirimde, kombinini 6 harflik kodla arkadaşına gönder. Yeni öldürme efektleri, Yılbaşı kozmetikleri (7 Ocak'a kadar) ve AsuraVIP'e hareketli pelerinler geldi.\nSunucu sohbetini launcher'dan izle, arkadaşını davet et: 3 saat oynayınca ikinize de AC. AC yükleme de artık launcher'ın içinde.",
     "date": "2026-11-23"
@@ -19,10 +24,5 @@
     "body": "Oyunda /esle yazıp Discord hesabını bağla, ödüllerini kap! Eşleyen herkese 3x Titan Kasası, 3x Spawner Kasası, 5x Para Kasası anahtarı, 100.000 TL ve Discord'da Büyük Asura rolü. Ödüller her hesaba bir kez verilir.",
     "date": "2026-10-18",
     "link": "https://discord.asurasmp.com"
-  },
-  {
-    "title": "Asura Launcher 1.0.0 çıktı!",
-    "body": "Artık /login yazmak yok: sunucu şifreni launcher'a bir kez kaydet, gerisini launcher halleder. Hesabını Discord'a bağlarsan şifreni unuttuğunda launcher'dan yenileyebilirsin. Günlük hediye, giriş serisi ve pelerinler bundan sonra yalnızca launcher girişi doğrulanan hesaplara verilir; şifreni Profiller sayfasındaki anahtar düğmesinden kaydetmeyi unutma.",
-    "date": "2026-10-09"
   }
 ]
