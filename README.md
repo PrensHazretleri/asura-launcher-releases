@@ -8,6 +8,35 @@ Windows ilk kurulumda "bilinmeyen yayıncı" uyarısı gösterebilir; "Ek bilgi"
 
 # Güncelleme Geçmişi
 
+## 2.8.0 — 2026-12-07
+
+- Yeni: Yılbaşı Takvimi. 31 Aralık'a kadar her gün Ana Sayfa'daki takvimden bir kutu aç: kasa anahtarları, 25 Aralık'ta Noel Baba Şapkası. Ay boyunca en az 10 kutu açana 31 Aralık'ta satılmayan Yılbaşı Pelerini.
+- Yeni: Asura Pass. Görevleri bitirdikçe puan topla, 30 seviyelik Kış Sezonu'nda ödülleri al. Ücretsiz hat herkese açık, AC hattında daha fazla ödül ve son seviyede Kış Sezonu Pelerini. Yeni Asura Pass sekmesinde.
+- Yeni: Kozmetik istek listesi. Kıyafet sayfasında beğendiğin kozmetiğe kalp bırak; arkadaşların Ana Sayfa'daki arkadaş listesinden listeni görüp tek tıkla hediye edebilir.
+- Yeni: Hediyeye not. Kozmetik ya da AsuraVIP hediye ederken kısa bir not yaz, oyunda ve launcher'da hediyenle birlikte görünür.
+- Yeni: Oyunda kozmetik satın al. Esc > Kozmetikler'de almadığın bir kozmetiğe iki kez tıkla, AC'nle hemen alınır ve üstüne takılır. Bakiyen ekranın üstünde görünür.
+- Yeni kozmetik türleri: İnci izi (fırlattığın Ender incisinin ardında), Ok izi (attığın okların ardında) ve Totem efekti (totemin patlayınca). Her birinden 3 tane, sunucudaki herkes görür.
+- Yeni: Ölüm özeti. Ölünce sohbette son 15 saniyenin özeti: seni kim neyle öldürdü, kalan canı, kimden ne kadar hasar aldın, senin isabetlerin ve patlayan totemlerin.
+- Yeni: Başarımlar ve rozetler. 27 başarım (oynama, PvP, düello, boss'lar, keşif, topluluk); en nadir 3 rozetin profilinde adının yanında görünür. Sıralama'da ve sitede asurasmp.com/oyuncu/adın sayfasında.
+- Yeni: Ceza itirazı. Ban, susturma ya da uyarı aldıysan Ana Sayfa'daki karttan itirazını yaz; yetkililer launcher'dan cevaplar, cevabı aynı kartta görürsün.
+- Yeni: Öldürme mesajları. Birini öldürünce sohbete senin mesajın düşer: Kızıl Hüküm, Taht Muhafızı, Gölge Darbesi, Gök Gürültüsü, Buz Kesiği, Ejder Nefesi. Kıyafet sayfasında yeni Mesaj sekmesi, sunucudaki herkes görür.
+- Yeni: Silah kaplamaları. Kılıcın, baltan ve gürzün Kızıl Kaplama, Altın Hükümdar, Buz Kristali, Ejder Kemiği, Obsidyen Kaplama ya da Gece Yıldızı görünümüne bürünür; sunucudaki herkes görür. Kıyafet sayfasında yeni Silah sekmesi. Sunucuya girince gelen kaynak paketini kabul etmen yeterli, eşyan değişmez, yalnızca görünüşü.
+- Yeni: Unvanlar. Başarımlarla ve Asura Pass ile unvan kazan (İlk Kan, Ejderha Avcısı, Kış Yolcusu...). Seçtiğin unvan oyunda TAB listesinde ve sohbette adının yanında, launcher ve sitede profilinde görünür. Sıralama > profilin > "Unvan ve süsler" ya da oyunda /unvan.
+- Yeni: Profil süsleri. Profilinin üstüne pikselli bir afiş, kafanın etrafına bir çerçeve: 6 afiş ve 6 çerçeve, AC ile ya da başarım ve Pass ile açılır. Launcher'da ve sitede herkes görür.
+- Yeni: PvP geçmişi ve rakipler. Profilde son 10 dövüşün (kazandın mı, rakip, silah, kalan can), son 30 günün K/D'si, baş düşmanın ve en çok öldürdüğün oyuncu. Rakibin adına basınca onun profili açılır.
+- Yeni: Haftalık kozmetik denemesi. Haftada bir, sende olmayan bir kozmetiği 1 saat ücretsiz giy: Kıyafet sayfasında kozmetiğin altındaki kum saatine bas. Süre bitince kendiliğinden çıkar, beğenirsen hemen alabilirsin.
+- Yeni: Launcher Gecesi. Her Cumartesi 21.00-23.00 arası launcher'la oynayanlar görevlerden iki kat Asura Pass puanı alır. Saatler Pass sekmesinde görünür.
+- Yeni: Ayar eşitleme. Tuşların, faren, görüş alanın, sohbet ve ses ayarların, Asura Client göstergelerin ve mod seçimlerin hesabınla saklanır; başka bir bilgisayarda launcher'a girince geri gelir. Ayarlar > Ayarlarım.
+- Yeni: Başka launcher'dan aktar. Minecraft Launcher, TLauncher, Lunar, Feather, Prism, CurseForge ya da Modrinth'teki tuşlarını, fare ve ses ayarlarını ve kaynak paketlerini tek tıkla al (1.8 PvP ayarları da çevrilir). Ayarlar > Ayarlarım.
+- Yeni: Yıl sonu özeti. 31 Aralık - 7 Ocak arası Ana Sayfa'da yılın: oynama süren, öldürmelerin, en iyi sıralaman, baş düşmanın, takvim kutuların ve Pass seviyen. Kartını kaydet, Discord'da paylaş.
+- Yeni: Rust Edition göstergeleri. FPS, ping, zırh, koordinat, tuş göstergesi, CPS, efektler, saat ve daha fazlasını Ayarlar > Rust Edition'dan aç, kapat; yazı rengini ve kutuların koyuluğunu seç. İlk açılışta FPS, ping ve zırh açık gelir, oyunda kendin ayarladıkların korunur. Envanterde sürükleyerek taşıma ve bağlantı koparsa yeniden bağlanma da açık gelir. Yayıncı Modu Rust Edition'da da koordinatı ve sunucu adresini gizler.
+- Yeni: Rust Edition'da Esc > Asura SMP menüsü genişledi. Kozmetikler'de pelerinin yanında bütün kozmetiklerini (şapka, kanat, öldürme efekti, öldürme mesajı, silah kaplaması...) takıp çıkarabilirsin, seçtiklerin sonraki girişte de üstünde kalır. Yeni Unvan düğmesiyle unvanını seç; Günlük Ödül'de Asura Pass seviyeni, bekleyen Pass ödüllerini ve Yılbaşı Takvimi kutunu gör.
+- Yeni: Bir mod güncellemesinden sonra oyun açılırken çökerse launcher son çalışan mod sürümlerine kendiliğinden döner; çökme penceresinde "Tekrar oyna" ile hemen girersin.
+- Sorunlu bir mod sürümü çıkınca artık launcher güncellemesi beklemeden uzaktan durdurulabiliyor, oyuncular çökme yaşamadan eski sürümde kalır.
+- Düzeltme: 26.3'te Sodium'un yeni sürümü Sodium Extra ile uyuşmadığı için oyun sunucuya girerken çöküyordu. Uyumlu sürümler sabitlendi.
+- Düzeltme: Profiller'de kayıtlı sunucu şifresini değiştirince launcher girişi bazen reddediliyordu ("Şifreyi unut" yapmadan düzelmiyordu). Artık şifre kaydedilirken hangisinin doğru olduğu sorulur, yanlışsa hemen söylenir.
+- Düzeltme: Oyundaki Esc > Kozmetikler 1920x1080 ve daha küçük ekranlarda alttan taşıyordu (Çıkar ve Geri düğmeleri, "Pelerin takıldı" gibi yazılar görünmüyordu). Artık ekrana sığacak kadar küçülüyor.
+
 ## 2.7.1 — 2026-11-26
 
 - Yetkili sekmesi artık yalnızca Moderatör, Admin ve Yönetici hesaplarında görünür. Rehber hesaplarında sekme gizlendi.
