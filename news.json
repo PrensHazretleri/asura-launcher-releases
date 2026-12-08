@@ -1,5 +1,10 @@
 [
   {
+    "title": "Asura Launcher 2.8.3 çıktı: AsuraVIP'e Mekanik Set!",
+    "body": "AsuraVIP'lere özel mekanik set geldi: çarkları dönen Mekanik Kanat, çelik tüylü Titan Kanadı, Mekanik Miğfer, pistonlu Mekanik Eldiven ve omzuna konan Çelik Kartal, hepsi altışar renkle. Kıyafet sayfasında ya da oyunda Esc > Kozmetikler'den tak.\nMekanik kanatlar süzülürken kızarır, uçlarından ışık izleri süzülür; birini öldürünce bıçaklar akkor olur, kıvılcımlar saçılır, çarklar son hız döner.\nElytrayla süzülürken artık elytranın yerine taktığın kanat görünüyor, bütün kanatlarda.",
+    "date": "2026-12-08"
+  },
+  {
     "title": "Asura Launcher 2.8.2 çıktı: AsuraVIP'e İblis ve Valkür Kanatları!",
     "body": "AsuraVIP'lere özel iki yeni HD kanat geldi: İblis Kanadı ve Valkür Kanadı, altışar renkle. Kıyafet sayfasında ya da oyunda Esc > Kozmetikler'de renk noktasına tıklayıp seç. AsuraVIP'e 6 hareketli İblis pelerini de geldi.\nArtık bütün kanatlar eğilince sırtına kapanıyor, kalkınca açılıyor.\nRust Edition'da sunucu yeniden başlayınca launcher seni Asura'ya kendiliğinden geri sokuyor.",
     "date": "2026-12-08"
@@ -18,10 +23,5 @@
     "title": "Asura Launcher 2.6 çıktı: Hediye et ve Birlikte gir!",
     "body": "Artık arkadaşına kozmetik, paket ya da 30 gün AsuraVIP hediye edebilirsin: Kıyafet sayfasında hediye simgesine bas, adını yaz, AC bakiyenle gönder. Oyundaysa hemen haberi olur.\nArkadaş listen artık hesabına bağlı: kim launcher'da, kim oyunda gör. \"Birlikte gir\" ile arkadaşını çağır, kabul edince ikinizin de oyunu açılıp sunucuya girer.\n2.6.1 ile pelerin yuvaları da geldi: onaylanan pelerinlerin saklanır (MVIP 3, MVIP+ 5, AsuraVIP 10), Kıyafet sayfasında tek tıkla aralarında geçersin. Kapanan shader'lar da geri geliyor.",
     "date": "2026-11-20"
-  },
-  {
-    "title": "Asura Launcher 2.5.0 çıktı: Kozmetikler geldi!",
-    "body": "Kıyafet sayfasında 35 kozmetik seni bekliyor: şapka, kanat, efekt, eldiven, omuz hayvanı, kuyruk ve yürüyüş izi. Hepsi Minecraft tarzında, piksel piksel ve 3 boyutlu. Asura Launcher ile oynayan herkes seni onlarla görür.\nFiyatlar 50 AC'den başlıyor; Kış Paketi 308 AC, Melek Seti 160 AC (%20 indirimli). Kozmetiğe tıkla, karakterinde 3D dene, AC bakiyenle tek tıkla al. Oyunda Esc > Kozmetikler'den takıp çıkarabilirsin.\nYeni hile koruması da geldi: hile modları otomatik kaldırılır, kendi hilesiz modların serbest.",
-    "date": "2026-11-17"
   }
 ]
