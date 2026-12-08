@@ -8,6 +8,11 @@ Windows ilk kurulumda "bilinmeyen yayıncı" uyarısı gösterebilir; "Ek bilgi"
 
 # Güncelleme Geçmişi
 
+## 2.8.4 — 2026-12-08
+
+- Yeni: Asura modu ve yeni kozmetikler artık launcher güncellemesi beklemeden geliyor; oyunu açınca launcher yenilerini kendisi indirir.
+- Yeni: Sunucudan gelen yeni bir mod sürümü oyununu açılır açılmaz çökertirse launcher o bilgisayarda kendi moduna döner, çökme penceresinde hangi sürüme dönüldüğü yazar.
+
 ## 2.8.3 — 2026-12-08
 
 - Yeni: AsuraVIP'e özel iki mekanik kanat daha, Mekanik Kanat ve Titan Kanadı. Mekanik Kanat'ın çarkları gerçekten döner, Titan Kanadı omuz zırhlı ve çelik tüylü. İkisinin de aynı 6 rengi var.
