@@ -8,6 +8,15 @@ Windows ilk kurulumda "bilinmeyen yayıncı" uyarısı gösterebilir; "Ek bilgi"
 
 # Güncelleme Geçmişi
 
+## 2.8.3 — 2026-12-08
+
+- Yeni: AsuraVIP'e özel iki mekanik kanat daha, Mekanik Kanat ve Titan Kanadı. Mekanik Kanat'ın çarkları gerçekten döner, Titan Kanadı omuz zırhlı ve çelik tüylü. İkisinin de aynı 6 rengi var.
+- Yeni: Mekanik Kanat ve Titan Kanadı dururken toplanır, koşunca ve uçunca yelpaze gibi açılır. Süzülürken bıçakları kızarır, uçlarından kanadın renginde ışık izleri süzülür. Birini öldürünce bıçaklar akkor olur, kıvılcımlar saçılır, çarklar son hız döner.
+- Yeni: AsuraVIP'e özel üç yeni kozmetik: dişlileri dönen Mekanik Miğfer, pistonlu Mekanik Eldiven ve omzuna konan Çelik Kartal. Her biri ayrı takılır, 6'şar rengi var.
+- Yeni: Elytrayla süzülürken elytranın yerine taktığın kanat görünür, yere inince elytran yine görünür. Bütün kanatlarda geçerli.
+- Yeni: Mekanik kanatların sesi var: açılırken metal şakırtısı, süzülürken hafif çark sesi. İstemezsen Esc > Client Ayarları > Kanat Sesleri'nden kapat.
+- İyileştirme: Kalabalıkta mekanik setler FPS'ini daha az düşürür. Uzaktaki oyuncuların kanadı, miğferi, eldiveni ve kartalı daha sade, ışık izleri daha seyrek çizilir; yakındakiler aynı kalır.
+
 ## 2.8.2 — 2026-12-08
 
 - Yeni: AsuraVIP'e özel iki HD kanat, İblis Kanadı ve Valkür Kanadı. İkisinin de 6 rengi var: kızıl, mavi, mor, yeşil, pembe ve altın. Kıyafet sayfasında ya da oyunda Esc > Kozmetikler'de kanadın altındaki renklere tıkla, üstünde dene.
