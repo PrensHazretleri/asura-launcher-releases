@@ -1,5 +1,10 @@
 [
   {
+    "title": "Asura Launcher 2.8.2 çıktı: AsuraVIP'e İblis ve Valkür Kanatları!",
+    "body": "AsuraVIP'lere özel iki yeni HD kanat geldi: İblis Kanadı ve Valkür Kanadı, altışar renkle. Kıyafet sayfasında ya da oyunda Esc > Kozmetikler'de renk noktasına tıklayıp seç. AsuraVIP'e 6 hareketli İblis pelerini de geldi.\nArtık bütün kanatlar eğilince sırtına kapanıyor, kalkınca açılıyor.\nRust Edition'da sunucu yeniden başlayınca launcher seni Asura'ya kendiliğinden geri sokuyor.",
+    "date": "2026-12-08"
+  },
+  {
     "title": "Asura Launcher 2.8.0 çıktı: Asura Pass, Yılbaşı Takvimi ve Silah Kaplamaları!",
     "body": "Yeni Asura Pass sekmesinde görevlerle puan topla, Kış Sezonu'nun 30 seviyesindeki ödülleri al. Ana Sayfa'daki Yılbaşı Takvimi'nden 31 Aralık'a kadar her gün bir kutu aç; 10 kutu açana Yılbaşı Pelerini.\nKıyafet sayfasında silah kaplamaları, öldürme mesajları, inci ve ok izleri, totem efektleri; haftada bir kozmetiği 1 saat ücretsiz dene. Başarımlarla rozet ve unvan kazan, unvanın TAB listesinde ve sohbette görünür.\nÖlüm özeti, PvP geçmişi, ceza itirazı ve ayar eşitleme de geldi. Her Cumartesi 21.00-23.00 Launcher Gecesi: görevlerden iki kat Pass puanı.",
     "date": "2026-12-07"
@@ -18,11 +23,5 @@
     "title": "Asura Launcher 2.5.0 çıktı: Kozmetikler geldi!",
     "body": "Kıyafet sayfasında 35 kozmetik seni bekliyor: şapka, kanat, efekt, eldiven, omuz hayvanı, kuyruk ve yürüyüş izi. Hepsi Minecraft tarzında, piksel piksel ve 3 boyutlu. Asura Launcher ile oynayan herkes seni onlarla görür.\nFiyatlar 50 AC'den başlıyor; Kış Paketi 308 AC, Melek Seti 160 AC (%20 indirimli). Kozmetiğe tıkla, karakterinde 3D dene, AC bakiyenle tek tıkla al. Oyunda Esc > Kozmetikler'den takıp çıkarabilirsin.\nYeni hile koruması da geldi: hile modları otomatik kaldırılır, kendi hilesiz modların serbest.",
     "date": "2026-11-17"
-  },
-  {
-    "title": "Discord Hesap Eşleme",
-    "body": "Oyunda /esle yazıp Discord hesabını bağla, ödüllerini kap! Eşleyen herkese 3x Titan Kasası, 3x Spawner Kasası, 5x Para Kasası anahtarı, 100.000 TL ve Discord'da Büyük Asura rolü. Ödüller her hesaba bir kez verilir.",
-    "date": "2026-10-18",
-    "link": "https://discord.asurasmp.com"
   }
 ]
