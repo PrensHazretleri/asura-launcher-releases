@@ -8,6 +8,13 @@ Windows ilk kurulumda "bilinmeyen yayıncı" uyarısı gösterebilir; "Ek bilgi"
 
 # Güncelleme Geçmişi
 
+## 2.8.2 — 2026-12-08
+
+- Yeni: AsuraVIP'e özel iki HD kanat, İblis Kanadı ve Valkür Kanadı. İkisinin de 6 rengi var: kızıl, mavi, mor, yeşil, pembe ve altın. Kıyafet sayfasında ya da oyunda Esc > Kozmetikler'de kanadın altındaki renklere tıkla, üstünde dene.
+- Yeni: AsuraVIP'e özel 6 hareketli pelerin: Kızıl, Mavi, Mor, Yeşil, Pembe ve Altın İblis.
+- Yeni: Eğilince kanatların sırtına kapanır, kalkınca yeniden açılır. Bütün kanatlarda geçerli.
+- Düzeltme: Rust Edition'da sunucu yeniden başlayınca oyun seni geri sokmuyordu (Asura'nın kapanma ekranını "atıldın" sanıyordu). Artık launcher sunucunun açılmasını bekleyip seni kendiliğinden tekrar sokuyor, Java'daki gibi. Atılınca ya da banlanınca girmez; sunucu listesine dönersen bekleme durur. Ayarlar > Rust Edition > "Bağlantı koparsa yeniden bağlan" ile kapatabilirsin.
+
 ## 2.8.0 — 2026-12-07
 
 - Yeni: Yılbaşı Takvimi. 31 Aralık'a kadar her gün Ana Sayfa'daki takvimden bir kutu aç: kasa anahtarları, 25 Aralık'ta Noel Baba Şapkası. Ay boyunca en az 10 kutu açana 31 Aralık'ta satılmayan Yılbaşı Pelerini.
