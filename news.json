@@ -1,5 +1,10 @@
 [
   {
+    "title": "Asura Launcher 2.8.4 çıktı: Yenilikler artık güncelleme beklemeden geliyor!",
+    "body": "Yeni kozmetikler ve Asura modundaki düzeltmeler artık launcher güncellemesi beklemeden geliyor: launcher'ı açınca yeni kozmetikler Kıyafet sayfasına, oyunu açınca modun en yeni sürümü kendiliğinden iner.\nYeni gelen bir mod oyununu açılışta çökertirse launcher eskisine döner, sen bir şey yapmazsın.",
+    "date": "2026-12-08"
+  },
+  {
     "title": "Asura Launcher 2.8.3 çıktı: AsuraVIP'e Mekanik Set!",
     "body": "AsuraVIP'lere özel mekanik set geldi: çarkları dönen Mekanik Kanat, çelik tüylü Titan Kanadı, Mekanik Miğfer, pistonlu Mekanik Eldiven ve omzuna konan Çelik Kartal, hepsi altışar renkle. Kıyafet sayfasında ya da oyunda Esc > Kozmetikler'den tak.\nMekanik kanatlar süzülürken kızarır, uçlarından ışık izleri süzülür; birini öldürünce bıçaklar akkor olur, kıvılcımlar saçılır, çarklar son hız döner.\nElytrayla süzülürken artık elytranın yerine taktığın kanat görünüyor, bütün kanatlarda.",
     "date": "2026-12-08"
@@ -18,10 +23,5 @@
     "title": "Asura Launcher 2.7.0 çıktı: Görevler, Sıralama ve Günün Mağazası!",
     "body": "Ana Sayfa'da her gün ve her hafta yeni görevler: bitir, kristali oyunda hemen al. Yeni Sıralama sekmesinde sunucunun en iyilerini ve herkesin profilini gör, FIFA tarzı oyuncu kartını oluşturup paylaş.\nKıyafet sayfasında her gün 4 kozmetik indirimde, kombinini 6 harflik kodla arkadaşına gönder. Yeni öldürme efektleri, Yılbaşı kozmetikleri (7 Ocak'a kadar) ve AsuraVIP'e hareketli pelerinler geldi.\nSunucu sohbetini launcher'dan izle, arkadaşını davet et: 3 saat oynayınca ikinize de AC. AC yükleme de artık launcher'ın içinde.",
     "date": "2026-11-23"
-  },
-  {
-    "title": "Asura Launcher 2.6 çıktı: Hediye et ve Birlikte gir!",
-    "body": "Artık arkadaşına kozmetik, paket ya da 30 gün AsuraVIP hediye edebilirsin: Kıyafet sayfasında hediye simgesine bas, adını yaz, AC bakiyenle gönder. Oyundaysa hemen haberi olur.\nArkadaş listen artık hesabına bağlı: kim launcher'da, kim oyunda gör. \"Birlikte gir\" ile arkadaşını çağır, kabul edince ikinizin de oyunu açılıp sunucuya girer.\n2.6.1 ile pelerin yuvaları da geldi: onaylanan pelerinlerin saklanır (MVIP 3, MVIP+ 5, AsuraVIP 10), Kıyafet sayfasında tek tıkla aralarında geçersin. Kapanan shader'lar da geri geliyor.",
-    "date": "2026-11-20"
   }
 ]
