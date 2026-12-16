@@ -8,6 +8,19 @@ Windows ilk kurulumda "bilinmeyen yayıncı" uyarısı gösterebilir; "Ek bilgi"
 
 # Güncelleme Geçmişi
 
+## 2.8.5 — 2026-12-17
+
+- Yeni: Rust Edition'da Esc menüsü ve Kozmetikler ekranı artık Java'daki gibi: karakter önizlemesi, sekmeler, üstüne gelince deneme, satın alma ve pelerin seçimi. Kanatlar, şapkalar, kuyruklar ve diğer 3D kozmetikler de Rust'ta oyuncuların üstünde görünüyor.
+- Yeni: Rust Edition'da Kıyafet sayfasında seçtiğin kozmetikler artık sunucuya gidiyor, Java ile oynayanlar seni onlarla görür. Oyunda Esc > Kozmetikler'den taktığın ya da çıkardığın şey de launcher'daki seçimine yazılır.
+- Yeni: Rust Edition'da efektler (Alev Halesi, Kalpler, Kar Yağışı...) ve yürüme izleri artık görünüyor, hem seninki hem başkalarınınki.
+- Yeni: Rust Edition'ın düğmeleri, kaydırıcıları ve yazı kutuları Asura renklerinde. Kendi arayüz paketin varsa o geçerli olur.
+- Yeni: Rust Edition'da Mekanik, Titan ve Kristal kanatların sesi var: açılırken ve kapanırken metal ya da kristal sesi, süzülürken hafif çark ve çan sesi. Birini öldürünce kanat çınlar, kıvılcımlar saçılır, korlar yükselir. Sesleri Ayarlar > Rust Edition'dan kapatabilirsin.
+- Yeni: Rust Edition'a Java'daki üç gösterge geldi: Yön, Crystal PvP (totem, kristal, obsidyen, inci sayısı ve inci bekleme süresi) ve Totem Sayacı. Ayarlar > Rust Edition > Göstergeler'den aç; ekranın sağında, efektlerin altında durur.
+- Yeni: Rust Edition'a Java'daki yardımcı modlar geldi: yakınlaştırma (C'ye basılı tut, tekerlekle daha çok yaklaş), serbest bakış (sol Alt'a basılı tutunca kamera karakterinin etrafında döner), AppleSkin gibi doygunluk ve yemek bilgisi, shulker kutularının içini gösteren önizleme. Hepsi açık gelir, Ayarlar > Rust Edition > Modlar'dan kapatabilirsin; tuşları oyunda Seçenekler > Kontroller > Asura'dan değiştirebilirsin.
+- Yeni: Rust Edition'da shader açabilirsin: Ayarlar > Rust Edition > Grafik'teki Shader anahtarı Complementary Reimagined'ı indirip seçer.
+- Hile koruması: Rust Edition dosyaları her açılışta kontrol edilir, değiştirilmişse yeniden kurulur. Oyun klasörüne eklenen başka Rust Edition modları kaldırılır, oyun da modlarının listesini sunucuya bildirir.
+- İyileştirme: Ana sayfadaki Rust Edition kartı artık neyin çalıştığını doğru söylüyor.
+
 ## 2.8.4 — 2026-12-08
 
 - Yeni: Asura modu ve yeni kozmetikler artık launcher güncellemesi beklemeden geliyor; oyunu açınca launcher yenilerini kendisi indirir.
