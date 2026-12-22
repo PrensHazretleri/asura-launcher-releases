@@ -1,5 +1,10 @@
 [
   {
+    "title": "Asura Launcher 2.9.0 çıktı: Rust Edition'a pelerinler, kombinler ve danslar!",
+    "body": "Rust Edition'da artık pelerinler görünüyor, Esc > Kozmetikler'de kombinlerini giyebiliyorsun. B tuşundaki tekerlekte Java'da seçtiğin danslar var, kendi eklediklerin de. Müzikleriyle birlikte çalar, Java oynayanlar seni, sen onları görürsün.\nMekanik kanatların ışık izleri Rust'a da geldi. Tek oyunculu dünyadaki Esc menüsü ve oyun takılınca kaybolan Asura menüsü düzeltildi.",
+    "date": "2026-12-22"
+  },
+  {
     "title": "Asura Launcher 2.8.5 çıktı: Rust Edition'a Java'daki gibi Esc menüsü ve 3D kozmetikler!",
     "body": "Rust Edition'da Esc menüsü ve Kozmetikler ekranı artık Java'daki gibi. Kanatlar, şapkalar, kuyruklar ve diğer 3D kozmetikler Rust'ta da oyuncuların üstünde görünüyor.\nRust'a yakınlaştırma (C), serbest bakış (sol Alt), AppleSkin gibi doygunluk bilgisi ve shulker önizlemesi geldi. Yön, Crystal PvP ve Totem Sayacı göstergeleri, kanat sesleri ve shader seçeneği Ayarlar > Rust Edition'da.",
     "date": "2026-12-17"
@@ -18,10 +23,5 @@
     "title": "Asura Launcher 2.8.2 çıktı: AsuraVIP'e İblis ve Valkür Kanatları!",
     "body": "AsuraVIP'lere özel iki yeni HD kanat geldi: İblis Kanadı ve Valkür Kanadı, altışar renkle. Kıyafet sayfasında ya da oyunda Esc > Kozmetikler'de renk noktasına tıklayıp seç. AsuraVIP'e 6 hareketli İblis pelerini de geldi.\nArtık bütün kanatlar eğilince sırtına kapanıyor, kalkınca açılıyor.\nRust Edition'da sunucu yeniden başlayınca launcher seni Asura'ya kendiliğinden geri sokuyor.",
     "date": "2026-12-08"
-  },
-  {
-    "title": "Asura Launcher 2.8.0 çıktı: Asura Pass, Yılbaşı Takvimi ve Silah Kaplamaları!",
-    "body": "Yeni Asura Pass sekmesinde görevlerle puan topla, Kış Sezonu'nun 30 seviyesindeki ödülleri al. Ana Sayfa'daki Yılbaşı Takvimi'nden 31 Aralık'a kadar her gün bir kutu aç; 10 kutu açana Yılbaşı Pelerini.\nKıyafet sayfasında silah kaplamaları, öldürme mesajları, inci ve ok izleri, totem efektleri; haftada bir kozmetiği 1 saat ücretsiz dene. Başarımlarla rozet ve unvan kazan, unvanın TAB listesinde ve sohbette görünür.\nÖlüm özeti, PvP geçmişi, ceza itirazı ve ayar eşitleme de geldi. Her Cumartesi 21.00-23.00 Launcher Gecesi: görevlerden iki kat Pass puanı.",
-    "date": "2026-12-07"
   }
 ]
