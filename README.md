@@ -8,6 +8,24 @@ Windows ilk kurulumda "bilinmeyen yayıncı" uyarısı gösterebilir; "Ek bilgi"
 
 # Güncelleme Geçmişi
 
+## 2.9.0 — 2026-12-22
+
+- Yeni: Rust Edition'da pelerinler artık görünüyor: launcher pelerinleri, seri ödülleri ve oyuncuların kendi yüklediği pelerinler. Elytra takınca pelerinin deseni kanatlara geçer.
+- Yeni: Rust Edition'da Esc > Kozmetikler'e Kombinler sekmesi geldi: launcher'da kaydettiğin kombinleri oyundan çıkmadan giyebilirsin. Kombindeki skin sunucuya bir sonraki girişinde görünür.
+- Yeni: Rust Edition'da danslar: B tuşundaki tekerlekte Java'da seçtiğin danslar var. Java oyuncularının danslarını Rust'ta, Rust oyuncularının danslarını Java'da görürsün.
+- Yeni: Java'da Emotecraft'a kendin eklediğin danslar da Rust Edition'ın tekerleğine gelir ve herkes görür. Bedeni büyütüp küçülten danslar Rust'ta gösterilemez, onların yerine tekerleğe başka bir dansın gelir.
+- Yeni: Rust Edition'da dansların müziği çalar, yakınındaki oyuncularınki de. Sesini Seçenekler > Müzik ve Sesler'deki Oyuncular ayarından kısabilirsin.
+- Yeni: Rust Edition'da Mekanik, Titan ve Kristal kanatların ışığı da Java'daki gibi: süzülürken uçlarından ışık izleri süzülür, birini öldürünce kenarları parlar.
+- Yeni: Rust Edition'da Esc > Kozmetikler'de öldürme mesajının ve silah kaplamasının önizlemesi var.
+- Yeni: Yayıncı Modu açıkken Rust Edition'ın F3 ekranı koordinatları ve konumunu belli eden diğer bilgileri göstermez.
+- Düzeltme: Rust Edition'da elytra ile süzülürken, yüzerken ve emeklerken kanatlar ve diğer kozmetikler artık karakterle birlikte yatıyor; önceden karakterin üstünde dik duruyordu.
+- Düzeltme: Rust Edition'da tek oyunculu dünyada Esc menüsündeki düğmeler artık yazdığını yapıyor; önceden "Oyun Ayarları" dünyadan çıkarıyordu. Tek oyunculu dünyada menüde "Dünya Ayarları" ve "Kaydet ve Ana Menüye Dön" var.
+- Düzeltme: Rust Edition'da bilgisayar bir an takılınca Asura'nın Esc menüsü ve kozmetikleri bazen oyun yeniden başlatılana kadar kayboluyordu; oyun artık böyle kısa takılmalarda onları kapatmıyor.
+- Düzeltme: Rust Edition'da Yön, Crystal PvP ve Totem Sayacı göstergeleri artık Horizon'un saatinin ve diğer göstergelerinin üstüne binmiyor. Esc menüsünün köşesindeki deneme yazısı da kalktı.
+- Düzeltme: Rust Edition'da görünmez olan oyuncuların kozmetikleri artık görünmüyor.
+- Düzeltme: Rust Edition'da yerde elytra takılıyken kanat kozmetiği artık elytranın üstüne binmiyor, Java'daki gibi yalnız elytra görünüyor. Süzülünce kanadın görünür.
+- Düzeltme: Günlük Ödül ekranında seri pelerinine kalan gün artık doğru yazıyor; serin bozulduysa baştan sayar.
+
 ## 2.8.5 — 2026-12-17
 
 - Yeni: Rust Edition'da Esc menüsü ve Kozmetikler ekranı artık Java'daki gibi: karakter önizlemesi, sekmeler, üstüne gelince deneme, satın alma ve pelerin seçimi. Kanatlar, şapkalar, kuyruklar ve diğer 3D kozmetikler de Rust'ta oyuncuların üstünde görünüyor.
