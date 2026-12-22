@@ -8,6 +8,10 @@ Windows ilk kurulumda "bilinmeyen yayıncı" uyarısı gösterebilir; "Ek bilgi"
 
 # Güncelleme Geçmişi
 
+## 2.9.1 — 2026-12-22
+
+- Düzeltme: Rust Edition'ı ilk kez açanlarda çıkan "Rust Edition hazırlanamadı" hatası giderildi. Mojang 26.3'ün bir dosyasını değiştirdiği için kurulum yarıda kalıyordu.
+
 ## 2.9.0 — 2026-12-22
 
 - Yeni: Rust Edition'da pelerinler artık görünüyor: launcher pelerinleri, seri ödülleri ve oyuncuların kendi yüklediği pelerinler. Elytra takınca pelerinin deseni kanatlara geçer.
