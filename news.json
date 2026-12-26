@@ -1,5 +1,10 @@
 [
   {
+    "title": "Asura Launcher 3.0 çıktı: Anı Kaydet, İşaret Koyma ve Rust Modları!",
+    "body": "Java'da F8'e basınca oyunun son 30 saniyesi video olup Galeri'ye düşer (önce Ayarlar > Anı Kaydet'ten aç). Z tuşuyla baktığın yere işaret bırakırsın, yakındaki launcher arkadaşların ve partin görür.\nRust Edition'a modlar, dört yeni shader ve oyun içi Client Ayarları geldi; Java'daki ayarların kendiliğinden geçiyor. Göstergelerin boyutunu Arayüzü Düzenle'den değiştirebilirsin.\nLauncher'dan girenler birbirinin kozmetiklerini artık başka sunucularda da görüyor.",
+    "date": "2026-12-26"
+  },
+  {
     "title": "Asura Launcher 2.9.0 çıktı: Rust Edition'a pelerinler, kombinler ve danslar!",
     "body": "Rust Edition'da artık pelerinler görünüyor, Esc > Kozmetikler'de kombinlerini giyebiliyorsun. B tuşundaki tekerlekte Java'da seçtiğin danslar var, kendi eklediklerin de. Müzikleriyle birlikte çalar, Java oynayanlar seni, sen onları görürsün.\nMekanik kanatların ışık izleri Rust'a da geldi. Tek oyunculu dünyadaki Esc menüsü ve oyun takılınca kaybolan Asura menüsü düzeltildi.",
     "date": "2026-12-22"
@@ -17,11 +22,6 @@
   {
     "title": "Asura Launcher 2.8.3 çıktı: AsuraVIP'e Mekanik Set!",
     "body": "AsuraVIP'lere özel mekanik set geldi: çarkları dönen Mekanik Kanat, çelik tüylü Titan Kanadı, Mekanik Miğfer, pistonlu Mekanik Eldiven ve omzuna konan Çelik Kartal, hepsi altışar renkle. Kıyafet sayfasında ya da oyunda Esc > Kozmetikler'den tak.\nMekanik kanatlar süzülürken kızarır, uçlarından ışık izleri süzülür; birini öldürünce bıçaklar akkor olur, kıvılcımlar saçılır, çarklar son hız döner.\nElytrayla süzülürken artık elytranın yerine taktığın kanat görünüyor, bütün kanatlarda.",
-    "date": "2026-12-08"
-  },
-  {
-    "title": "Asura Launcher 2.8.2 çıktı: AsuraVIP'e İblis ve Valkür Kanatları!",
-    "body": "AsuraVIP'lere özel iki yeni HD kanat geldi: İblis Kanadı ve Valkür Kanadı, altışar renkle. Kıyafet sayfasında ya da oyunda Esc > Kozmetikler'de renk noktasına tıklayıp seç. AsuraVIP'e 6 hareketli İblis pelerini de geldi.\nArtık bütün kanatlar eğilince sırtına kapanıyor, kalkınca açılıyor.\nRust Edition'da sunucu yeniden başlayınca launcher seni Asura'ya kendiliğinden geri sokuyor.",
     "date": "2026-12-08"
   }
 ]
