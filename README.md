@@ -8,6 +8,28 @@ Windows ilk kurulumda "bilinmeyen yayıncı" uyarısı gösterebilir; "Ek bilgi"
 
 # Güncelleme Geçmişi
 
+## 3.0.0 — 2026-12-26
+
+- Yeni: Ana sayfada Rust Edition'ı seçince soldaki Modlar "Rust Modları" oluyor. Oradan JEI (eşya listesi ve tarifler), PvP Paketi (alçak ateş, totem ve inci sayaçları, hasar göstergesi, elytra açısı) ve Büyü Açıklamaları'nı açabilirsin.
+- Yeni: Rust Edition'a dört yeni shader geldi: Daybreak, Vanilla Horizon, Montarc ve Softlight. Complementary Reimagined ile birlikte Rust Modları sayfasından seçersin.
+- Yeni: Java'daki tuşların, fare hassasiyetin, ses, sohbet ve görüş ayarların ve göstergelerin Rust Edition'a kendiliğinden geçer. Rust'ta sonradan değiştirdiğin bir ayar, Java'da aynı ayarı değiştirene kadar öyle kalır.
+- Yeni: Rust Edition'ın Görüntü Ayarları ve diğer ayar sayfaları mor yerine Asura'nın kırmızı görünümünde.
+- Yeni: Rust Edition'da Esc menüsüne Client Ayarları geldi: Asura göstergeleri, yakınlaştırma, serbest bakış ve kanat sesleri oyundan çıkmadan açılıp kapanır. Oy Ver, Ekran Görüntüleri, Discord ve Sesleri Sıfırla da orada.
+- Yeni: Göstergelerin boyutu tek tek değişiyor. Arayüzü Düzenle'de göstergenin üstünde fare tekerleğini çevir ya da köşesinden tutup çek; hem Java'da hem Rust Edition'da. Rust Edition'ın kendi göstergelerinde (FPS, ping, zırh...) yalnız tekerlek çalışır.
+- Yeni: Rust Edition'da Yön, Crystal PvP ve Totem Sayacı'nı istediğin yere sürükleyebilirsin. Oyunda Sağ Shift ya da Client Ayarları > Arayüzü Düzenle.
+- Yeni: Rust Edition'da elindeki meşale etrafını aydınlatabilir (fener, ışık taşı ve lav kovası da). Ayarlar > Rust Edition > Oyun'dan açarsın, başta kapalı gelir.
+- Yeni: Rust Edition'da Asura'dayken Tab listesinde ping çubuk yerine sayı olarak yazar, iyiyse yeşil, kötüleştikçe sarı ve kırmızı.
+- Yeni: Rust Edition'da totem patlatan oyuncunun adının yanında kaç tane patlattığı yazar (-1, -2...). Ölünce ya da bir dakika patlatmayınca silinir. İkisini de Client Ayarları'ndan kapatabilirsin.
+- Yeni: Launcher'dan giren oyuncular birbirinin kozmetiklerini, pelerinlerini ve Asura işaretini artık başka sunucularda da görür (Java'da ve Rust Edition'da, launcher'da şifresi kayıtlı hesaplarda).
+- Yeni: Rust Edition kapanınca launcher ne kadar oynadığını ve FPS özetini gösterir, Java'daki gibi.
+- Yeni: Rust Edition'da 48 bloktan uzaktaki oyuncuların kozmetikleri de sade halleriyle görünür.
+- Yeni: İşaret koyma. Oyunda Z tuşuna basınca baktığın bloğa bir işaret bırakırsın; yakındaki launcher arkadaşların (birbirinizi eklediyseniz) ve /parti üyelerin adını ve uzaklığını görür, başka kimse görmez. İşaret 30 saniye durur. Tuşu Kontroller'den değiştirebilir, Client Ayarları > İşaretler'den kapatabilirsin (Java, Asura SMP'de).
+- Yeni: Anı Kaydet. Java'da F8'e basınca oyunun son 30 saniyesi video olur ve launcher'daki Galeri'ye düşer. Ayarlar > Anı Kaydet'ten açarsın (başta kapalı gelir); tuşu, kaliteyi ve sesi de oradan seçersin.
+- Düzeltme: Rust Edition'da şapka, kanat ve omuz peti artık zırhın içine girmiyor; miğfer ya da göğüslük giyince biraz dışarı kayıyor.
+- Düzeltme: Rust Edition'da bilgisayar bir an takılınca Kozmetikler ekranı kendiliğinden kapanıp Esc menüsüne dönmüyor.
+- Düzeltme: Rust Edition tam ekran açılıp yükleme bitince pencereye düşmüyor, tam ekranda kalıyor.
+- Düzeltme: Rust Edition'da shader açıkken İblis ve Kristal kanatlar, elytra ile uçarken ve ani hareketlerde önünde hayalet gibi görünmüyor.
+
 ## 2.9.1 — 2026-12-22
 
 - Düzeltme: Rust Edition'ı ilk kez açanlarda çıkan "Rust Edition hazırlanamadı" hatası giderildi. Mojang 26.3'ün bir dosyasını değiştirdiği için kurulum yarıda kalıyordu.
