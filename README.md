@@ -8,6 +8,33 @@ Windows ilk kurulumda "bilinmeyen yayıncı" uyarısı gösterebilir; "Ek bilgi"
 
 # Güncelleme Geçmişi
 
+## 3.1.0 — 2026-12-28
+
+- Yeni: Ana sayfa baştan yapıldı: iblisin tahtının önünde canlı bir kamp ateşi. O an oyunda olan arkadaşların ateşin başında kendi skinleriyle oturur. Takvim, hediye, görevler ve oy sağ altta; arkadaşlar, sohbet ve duyurular aynı sayfanın altında ("Daha fazla").
+- Yeni: Ana sayfadaki sahnenin üç teması var: Cehennem, Buz Diyarı ve End. Sağ üstteki "Tema"dan seçersin; iblisin kanatları, kılıcı, fenerler ve farenin kıvılcımları da temanın rengini alır.
+- Yeni: Profiller sayfası baştan yapıldı: hesapların kendi skinleriyle kaidelerde duruyor, tıkladığın öne yürüyüp seçiliyor. Şifre, Discord, hesap kilidi ve son girişler "Giriş ve güvenlik" panelinde. OYNA bu sayfadan da oyunu o hesapla açıyor. Hesap kaldırmak artık önce soruyor.
+- Yeni: Asura Pass sayfası baştan yapıldı: seviyeler lavın üstünde bir köprü, karakterin de geldiğin yerde duruyor. Ödüller resimleriyle görünüyor, hazır olanı tıklayıp alıyorsun. AC hattını almadan önce neler geleceğini ve kaç AC kalacağını görüyorsun.
+- Yeni: İnternetin kopar ya da launcher'ı kapatırsan yarım kalan indirme artık baştan başlamaz, kaldığı yerden devam eder.
+- Yeni: Oyun çökünce launcher artık çökme raporunu da okuyor. Sebep bir modsa adını, ekran kartı sürücüsüyse hangi sürücü olduğunu söylüyor.
+- Yeni: Ayarlar > Sorun Giderme'ye "Logu paylaş" geldi; oyun çökmese de takıldığında ya da donduğunda kullanabilirsin. Paylaşılan logun başında bilgisayar özetin (Windows, işlemci, RAM, ekran kartı) ve mod listen de olur, Windows kullanıcı adın gizlenir.
+- Yeni: OYNA'ya basınca bilgisayarda oyuna yetecek boş RAM yoksa launcher önce uyarıyor. İstersen "Bir daha gösterme"yi seç ya da Ayarlar > Oyun'dan kapat.
+- Yeni: Modlar > Java'da kendi eklediğin modların listesi var. Tek tek açıp kapatabilir, .jar dosyasını sürükleyip bırakarak yeni mod ekleyebilirsin. Sürümüne uymayan modların yanında uyarı çıkar. Hile koruması aynen sürüyor.
+- Düzeltme: Bilgisayarın RAM'i dolduğu için çöken oyunda launcher yanlışlıkla "RAM'i artır" diyordu; artık programları kapatmanı ya da ayrılan RAM'i düşürmeni söylüyor.
+- Yeni: Rust Edition'da Tab listesinde oyuncuların kafaları Java'daki gibi isimlerinin yanında görünüyor. "Tab'da Sayı Ping"i kapatırsan kafalar kalır, ping yine çubuk olarak görünür.
+- Değişiklik: Rust Edition, 26.3 için çıkan en yeni Horizon sürümüne geçti (20 Aralık). Horizon'a göre köylerde FPS daha yüksek, birçok hata da düzeltildi. İlk açılışta yeni dosyalar bir kez iner.
+- Değişiklik: Rust Edition'ın yükleme ekranında Horizon logosu çıkmaz, ayar sayfalarının sol üstünde de "Horizon" yerine "AsuraSMP" yazar.
+- Yeni: Rust Edition'da Fullbright (Tam Aydınlık) artık bütün sunucularda çalışıyor; Görüntü Ayarları'ndan açarsın. Complementary shader'ı açıkken karanlığı aydınlatmaz. Asura'da serbest, başka sunucularda yasak olabilir: açmadan önce o sunucunun kurallarına bak.
+- Yeni: Modlar sayfasında artık Java ve Rust Edition sekmeleri var. Sürüm değiştirmeden ikisinin de modlarını açıp kapatabilirsin. Rust Edition'ın yakınlaştırma, serbest bakış, AppleSkin, shulker önizlemesi, Mouse Tweaks ve dinamik ışık gibi modları da Ayarlar'dan bu sekmeye taşındı; seçimlerin aynen duruyor.
+- Düzeltme: Launcher'da skin, pelerin ya da ayar değişikliği, dosya o an başka bir işlemde açıksa kaydedilmeyebiliyordu. Launcher artık birkaç kez daha deniyor.
+- Düzeltme: Rust Edition'da sohbeti T yerine başka bir tuşla (örneğin Enter) açanlarda, mesaj yazarken O, V, M ve N tuşları artık grup ve ses ekranlarını açmıyor, mikrofonu ya da sesi kapatmıyor.
+- Düzeltme: Rust Edition'daki "Yapay zekâ yok" (No AI) ayarı açık kalınca otomatik geri girme, başka sunucularda kozmetik görme gibi launcher özellikleri çalışmıyordu. Launcher artık bu ayarı her açılışta kendisi kapatıyor.
+- Değişiklik: Rust Edition'da berrak su, berrak lav, isimlerin yanındaki logo, bölünmüş ekran, kayıt kısayolları ve parça ön üretimi artık her açılışta kapalı gelir.
+- Değişiklik: Rust Edition'da Asistan Kontrolü ve sandık sıralama düğmeleri de her açılışta kapalı gelir. Mouse Tweaks eskisi gibi çalışır.
+- Değişiklik: Ayarlar > Rust Edition sadeleşti: sunucu adresi, hız ve eldeki eşya sayısı göstergeleri kalktı (istersen oyunun PvP ve HUD sayfasından açarsın). Göstergelerin arka plan kutusunu kapatmak için koyuluğunu 0 yap.
+- Değişiklik: Rust Edition'ın kendi mod listesinde artık "Modlar buradan kurulmaz" yazıyor. Modlar launcher'daki Modlar sayfasından açılır.
+- Düzeltme: Başka modların Esc menüsüne eklediği düğmeler (Flashback'in kayıt başlat, duraklat, bitir ve iptal düğmeleri gibi) artık Asura'nın Esc menüsünün yanında da görünüyor (Java).
+- Düzeltme: İşaret koyma tuşunu (Z) basılı tutunca oyun sunucuya durmadan işaret gönderiyordu. Artık saniyede en çok bir işaret gider (Java).
+
 ## 3.0.0 — 2026-12-26
 
 - Yeni: Ana sayfada Rust Edition'ı seçince soldaki Modlar "Rust Modları" oluyor. Oradan JEI (eşya listesi ve tarifler), PvP Paketi (alçak ateş, totem ve inci sayaçları, hasar göstergesi, elytra açısı) ve Büyü Açıklamaları'nı açabilirsin.
