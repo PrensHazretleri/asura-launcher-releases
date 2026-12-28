@@ -1,5 +1,10 @@
 [
   {
+    "title": "🔥👑 ASURA LAUNCHER 3.1 GELDİ: İblisin tahtı kuruldu, kamp ateşi yandı! 👑🔥",
+    "body": "🏕️ YEPYENİ ANA SAYFA: Oyundaki arkadaşların kamp ateşinin başında kendi skinleriyle oturuyor. Cehennem, Buz Diyarı ve End temaları sağ üstteki \"Tema\"da.\n👥 PROFİLLER: Hesapların kendi skinleriyle kaidelerde, OYNA artık orada da var.\n🏆 ASURA PASS: Seviyeler lavın üstünde bir köprü, ödüller resimleriyle karşında.\n🧩 MODLAR: Java ve Rust Edition tek sayfada. Java'da kendi modunu sürükleyip bırak.\n🦀 RUST EDITION: En yeni Horizon, bütün sunucularda Fullbright, Tab'da oyuncu kafaları.\n🛠️ Oyun çökerse launcher sebebini söylüyor.",
+    "date": "2026-12-28"
+  },
+  {
     "title": "Asura Launcher 3.0 çıktı: Anı Kaydet, İşaret Koyma ve Rust Modları!",
     "body": "Java'da F8'e basınca oyunun son 30 saniyesi video olup Galeri'ye düşer (önce Ayarlar > Anı Kaydet'ten aç). Z tuşuyla baktığın yere işaret bırakırsın, yakındaki launcher arkadaşların ve partin görür.\nRust Edition'a modlar, dört yeni shader ve oyun içi Client Ayarları geldi; Java'daki ayarların kendiliğinden geçiyor. Göstergelerin boyutunu Arayüzü Düzenle'den değiştirebilirsin.\nLauncher'dan girenler birbirinin kozmetiklerini artık başka sunucularda da görüyor.",
     "date": "2026-12-26"
@@ -17,11 +22,6 @@
   {
     "title": "Asura Launcher 2.8.4 çıktı: Yenilikler artık güncelleme beklemeden geliyor!",
     "body": "Yeni kozmetikler ve Asura modundaki düzeltmeler artık launcher güncellemesi beklemeden geliyor: launcher'ı açınca yeni kozmetikler Kıyafet sayfasına, oyunu açınca modun en yeni sürümü kendiliğinden iner.\nYeni gelen bir mod oyununu açılışta çökertirse launcher eskisine döner, sen bir şey yapmazsın.",
-    "date": "2026-12-08"
-  },
-  {
-    "title": "Asura Launcher 2.8.3 çıktı: AsuraVIP'e Mekanik Set!",
-    "body": "AsuraVIP'lere özel mekanik set geldi: çarkları dönen Mekanik Kanat, çelik tüylü Titan Kanadı, Mekanik Miğfer, pistonlu Mekanik Eldiven ve omzuna konan Çelik Kartal, hepsi altışar renkle. Kıyafet sayfasında ya da oyunda Esc > Kozmetikler'den tak.\nMekanik kanatlar süzülürken kızarır, uçlarından ışık izleri süzülür; birini öldürünce bıçaklar akkor olur, kıvılcımlar saçılır, çarklar son hız döner.\nElytrayla süzülürken artık elytranın yerine taktığın kanat görünüyor, bütün kanatlarda.",
     "date": "2026-12-08"
   }
 ]
