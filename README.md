@@ -8,6 +8,14 @@ Windows ilk kurulumda "bilinmeyen yayıncı" uyarısı gösterebilir; "Ek bilgi"
 
 # Güncelleme Geçmişi
 
+## 3.1.1 — 2026-12-30
+
+- Düzeltme: Rust Edition'da yakınlaştırma artık Java'daki gibi: kamera aynı hızda dönüyor, tekerlekle 50 kata kadar yakınlaşıyor.
+- Düzeltme: Rust Edition'da serbest bakış (sol Alt) açıkken F5'e basınca karakter görünmez olmuyor.
+- Düzeltme: Rust Edition'da zıplarken ve uçarken kanatlar Java'daki gibi hızlı ve geniş çırpıyor.
+- Düzeltme: Rust Edition'da elytrayla süzülürken yalnız kanadın görünüyor, kozmetikler süzülmenin başında gövdeden ayrılmıyor.
+- Düzeltme: Rust Edition'da yanına gelen oyuncunun kozmetikleri gecikmeden görünüyor.
+
 ## 3.1.0 — 2026-12-28
 
 - Yeni: Ana sayfa baştan yapıldı: iblisin tahtının önünde canlı bir kamp ateşi. O an oyunda olan arkadaşların ateşin başında kendi skinleriyle oturur. Takvim, hediye, görevler ve oy sağ altta; arkadaşlar, sohbet ve duyurular aynı sayfanın altında ("Daha fazla").
