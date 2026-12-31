@@ -8,6 +8,16 @@ Windows ilk kurulumda "bilinmeyen yayıncı" uyarısı gösterebilir; "Ek bilgi"
 
 # Güncelleme Geçmişi
 
+## 3.1.2 — 2026-12-31
+
+- Yeni: Rust Edition'da J tuşuyla gece görüşü. Java'daki Gamma Utils gibi: J açıp kapatır, Sağ ve Sol Ok gücünü değiştirir; gücü, yumuşak geçiş, ışığa göre ayar ve boyuta göre ayar oyunda Seçenekler > Modlar > Asura SMP sayfasında. Shader ile de çalışır.
+- Yeni: Anı Kaydet artık Rust Edition'da da çalışıyor: tuşa basınca (başta F8) son 30 saniye video olur ve Galeri'ye düşer. Ayarlar > Anı Kaydet'ten açarsın.
+- Yeni: Rust Edition'da işaret koyma. Java'daki gibi Z'ye basınca baktığın yere işaret koyarsın, yakındaki arkadaşların ve partin görür. Client Ayarları'ndan ya da Modlar sayfasından kapatabilirsin.
+- Rust Edition'da ok tuşları artık Java'daki gibi kamerayı döndürmüyor.
+- Düzeltme: Rust Edition'da Fullbright (Tam Aydınlık) artık shader açıkken de karanlığı aydınlatıyor.
+- Düzeltme: Rust Edition'da Alt+Tab ile oyundan çıkıp dönünce sol Alt basılı kalmıyor, kamera serbest bakışta takılmıyor. Yakınlaştırma ve gece görüşü tuşları için de aynı.
+- Düzeltme: Hotbar'ın yanındaki işaretin adı ve mesafesi artık hotbar'ın altında kalmıyor, arkandaki işaret de ekrandaki yazıyla üst üste binmiyor (Java).
+
 ## 3.1.1 — 2026-12-30
 
 - Düzeltme: Rust Edition'da yakınlaştırma artık Java'daki gibi: kamera aynı hızda dönüyor, tekerlekle 50 kata kadar yakınlaşıyor.
